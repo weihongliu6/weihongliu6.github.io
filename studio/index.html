@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shadow Observer Digital Studio | Adelaide, Australia</title>
+<meta name="description" content="An independent studio led by Dr Weihong Liu in Adelaide, exploring human physiology through sleep research, medical illustration and digital publishing.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;background:#030611;color:#faf8f1;font:1rem/1.65 Arial,sans-serif;--gold:#e9c68c;--line:#ffffff29;--muted:#b5c1d0}
+a{color:inherit;text-decoration:none}button{color:inherit;font:inherit;background:none;border:0;cursor:pointer}a:hover,button:hover,summary:hover{color:var(--gold)}
+.wrap{width:86%;max-width:1340px;margin:auto}
+header,nav,.brand,footer,.links{display:flex;align-items:center;justify-content:space-between}
+header{height:96px;border-bottom:1px solid var(--line);position:relative;z-index:2}
+.brand{gap:14px;font:1.48rem/1.1 Georgia,serif;letter-spacing:-.04em}
+.brand small{display:block;color:var(--gold);font: .75rem/1 Arial,sans-serif;letter-spacing:.27em;text-transform:uppercase;margin-top:7px}
+nav{gap:clamp(22px,3vw,52px);font-size:.95rem}nav a:last-child{border:1px solid #e9c68c80;padding:9px 21px;border-radius:32px;color:var(--gold)}nav a:last-child:hover{background:var(--gold);color:#050915}
+#menu{display:none}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero img{position:absolute;right:-7%;top:0;height:100%;width:62%;object-fit:cover;object-position:27% center;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 26%),linear-gradient(transparent,black 8%,black 82%,transparent);mask-composite:intersect}
+.hero .wrap{padding:clamp(75px,8vw,140px) 0 clamp(88px,9vw,154px)}
+.label{font:.79rem/1.5 Arial,sans-serif;letter-spacing:.18em;color:var(--gold);text-transform:uppercase;display:flex;gap:14px;align-items:center}
+.label:before{content:'';height:1px;width:36px;background:currentColor}
+h1,h2,h3{font:normal 1em/1.04 Georgia,serif;letter-spacing:-.045em;margin:0}
+h1{font-size:clamp(3.4rem,7vw,8rem);margin:28px 0;line-height:1.01}
+em{color:var(--gold);font-weight:400}
+p{color:var(--muted);margin:18px 0;font-size:1.08rem}
+.hero p{max-width:min(44%,510px);font-size:clamp(1.08rem,1.4vw,1.38rem);line-height:1.6}
+.links{justify-content:flex-start;gap:32px;margin-top:35px}
+.cta{background:var(--gold);color:#080e1a;padding:14px 26px;border-radius:32px;font-weight:600}.cta:hover{background:#ffe1ad;color:#111}
+.under{border-bottom:1px solid var(--gold);padding:4px 0}
+section.wrap{border-top:1px solid var(--line);padding:66px 0 90px}
+h2{font-size:clamp(2.8rem,4.6vw,5rem);margin:14px 0 38px}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:4vw}
+.art{width:100%;aspect-ratio:1.9;object-fit:cover;border-radius:5px;display:block;background:radial-gradient(ellipse at center,#0f2c40,#050d1e);margin-bottom:24px}
+h3{font-size:clamp(2rem,3vw,3.5rem);margin-top:10px}
+.stage{color:#90d6dd;font-size:.86rem;letter-spacing:.12em;text-transform:uppercase}
+summary{cursor:pointer;list-style:none;color:var(--gold);border-top:1px solid var(--line);padding:16px 0}
+summary::-webkit-details-marker{display:none}summary:after{content:'＋';float:right}details[open] summary:after{content:'−'}
+details p{margin:0 0 16px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:4vw}
+.split p{margin-top:0}.split h2{margin-bottom:12px}.split a{display:inline-block;margin:8px 18px 8px 0}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.9rem;gap:20px}
+@media(max-width:950px){
+.hero img{width:58%;object-position:24% center;opacity:.78}.hero p{max-width:52%}
+nav{gap:18px}.wrap{width:90%}
+}
+@media(max-width:760px){
+header{height:78px}.brand{font-size:1.25rem;gap:10px}.brand small{font-size:.75rem;letter-spacing:.18em}.brand svg{width:42px}
+#menu{display:block;color:var(--gold);padding:10px}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:#080f20;flex-direction:column;align-items:stretch;padding:22px 26px;box-shadow:0 22px 30px #0009}nav.open{display:flex}nav a:last-child{align-self:start}
+.hero .wrap{padding:48px 0 0}.hero{display:flex;flex-direction:column}
+.hero img{position:relative;right:auto;order:2;width:100%;height:auto;opacity:1;margin-top:10px;mask-image:linear-gradient(transparent,#000 12%,#000 80%,transparent)}
+h1{font-size:clamp(2.65rem,12.5vw,5rem);margin:20px 0}.hero p{max-width:100%;font-size:1.05rem}
+.links{gap:22px;margin-top:25px;font-size:.93rem;flex-wrap:wrap}.cta{padding:12px 19px}
+.projects,.split{grid-template-columns:1fr;gap:28px}section.wrap{padding:45px 0}.label{font-size:.75rem;letter-spacing:.14em}
+footer{flex-wrap:wrap}h2{margin-bottom:26px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body id="top">
+<header class="wrap"><a href="#top" class="brand"><svg width="54" height="54" viewBox="0 0 60 60" fill="none" stroke="#e9c68c" stroke-width="1.6" aria-hidden="true"><circle cx="30" cy="30" r="26"/><path d="M2 30Q30 1 58 30Q30 59 2 30Z"/><circle cx="30" cy="30" r="12"/><path fill="#e9c68c" d="M30 18a12 12 0 1 0 10 19A13 13 0 0 1 30 18"/><circle cx="36" cy="25" r="1.6" fill="#e9c68c"/></svg><span>Shadow Observer<small>Digital Studio</small></span></a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav"><a href="#research">Research</a><a href="#education">Education</a><a href="#about">About</a><a href="founder.html">Founder</a><a href="https://library.shadowobserverbooks.com/library/">Digital Library</a></nav></header>
+<main>
+<section class="hero">
+<img src="mind.webp" alt="A human profile formed by fine threads of blue and gold light">
+<div class="wrap"><div class="label">Adelaide, Australia</div>
+<h1>The human body,<br><em>made visible.</em></h1>
+<p>We explore how the body works through sleep research, three-dimensional medical illustration and stories for curious readers.</p>
+<div class="links"><a class="cta" href="#research">Explore our work</a><a class="under" href="#about">About the studio</a></div></div>
+</section>
+<section class="wrap" id="research"><div class="label">Research</div><h2>Current projects</h2>
+<div class="projects">
+<article><canvas class="art" id="trace" width="1200" height="632" role="img" aria-label="Illustrative waveforms, generated without patient data"></canvas>
+<span class="stage">Research prototype</span><h3>SleepTrace</h3>
+<p>What can we learn by listening to a night of breathing? SleepTrace explores how to align a phone’s audio recording with oxygen saturation and pulse readings from a wearable ring.</p>
+<details><summary>Explore the research question</summary>
+<p>Two devices can start together and drift apart over eight hours. Our first goal is to measure that drift, flag missing readings and display the signals on a shared timeline.</p><p>We plan to compare recordings with clinical sleep studies before drawing conclusions about sleep apnoea. The illustration uses synthetic signals. SleepTrace is not a diagnostic tool.</p></details></article>
+<article><img class="art" src="heart.webp" alt="Artistic rendering of the heart with gold vessels and a translucent blue surface">
+<span class="stage">Concept development</span><h3>Shadow Human Atlas</h3>
+<p>How does a change in anatomy affect what the body can do? We’re designing an interactive atlas that lets learners explore a structure, watch it move and follow the consequences of a change.</p>
+<details><summary>Explore a proposed lesson</summary>
+<p>In a lesson on breathing during sleep, a learner could adjust the width of a virtual airway and watch how the airflow changes. A second view would show an illustrative breathing trace alongside the anatomy.</p><p>The challenge is to show which changes follow from the model’s assumptions and which would need evidence from a real recording.</p></details></article>
+</div></section>
+<section class="wrap split" id="education"><div><div class="label">Medical education</div><h2>Three minutes<br><em>inside the body.</em></h2></div>
+<div><p>Who sets the pace of a heartbeat? Why does a cold drink make a tooth hurt? Each episode of our 100-part Mandarin series, <i>Human Anatomy and Physiology</i>, starts with an everyday question and follows it into the body.</p><p>Our Chinese-language library brings together writing on metabolism, photography and the art of looking closely.</p><a class="under" href="https://library.shadowobserverbooks.com/library/" lang="en">Visit the Digital Library</a></div></section>
+<section class="wrap split" id="about"><div><div class="label">About the studio</div><h2>Dr Weihong Liu</h2>PhD, FRACGP · Founder &amp; General Practitioner</div><div>
+<p>Shadow Observer Digital Studio is an independent creative and research practice in Adelaide, South Australia. Dr Liu brings a photographer’s eye to questions he encounters as a GP.</p>
+<p>His research has taken him from the mechanics of ion channels to the electrical activity of the heart. Today he is exploring how overnight breathing sounds and blood oxygen readings could help researchers study sleep apnoea.</p><a class="under" href="founder.html">Biography &amp; publications</a><a class="under" href="https://weihongliu6.github.io/">Photography &amp; writing</a></div></section>
+</main>
+<footer class="wrap"><span>© 2026 Shadow Observer Digital Studio</span><a href="#top">Back to top</a></footer>
+<script>
+const menu=document.querySelector('#menu'),nav=document.querySelector('#nav');
+function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'Close':'Menu'}
+menu.onclick=()=>toggle(!nav.classList.contains('open'));nav.onclick=()=>toggle(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}});
+const c=document.querySelector('#trace').getContext('2d');
+for(let i=0;i<1200;i+=40){c.fillStyle='#9edfff0b';c.fillRect(i,0,1,632);c.fillRect(0,i,1200,1)}
+for(let j=0;j<105;j++){
+c.beginPath();c.strokeStyle=j===52?'#fff5d5':j<52?'#62e9ff50':'#ecb66548';c.lineWidth=j===52?3:1.3;
+for(let x=0;x<=1200;x++){const a=x/1200,b=(j-52)/52,v=a*24+b*1.7,w=Math.sin(a*Math.PI);
+c.lineTo(x,316+w*(Math.sin(v)*130*Math.sin(a*5.6+.5)+Math.sin(2*v+.6*b)*34+72*b*Math.cos(a*6)+10*Math.sin(6*v)))}c.stroke()}
+</script></body></html>
