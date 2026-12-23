@@ -375,6 +375,10 @@
     "projects/venice.html",
     "reader-test/index.html",
     "slowshutter.html",
+    "studio/founder.html",
+    "studio/heart.webp",
+    "studio/index.html",
+    "studio/mind.webp",
     "travel/index.html",
     "travel/kumano-kodo-2026/favicon.svg",
     "travel/kumano-kodo-2026/index.html",
@@ -444,7 +448,9 @@
     "notes/light-falls/assets/film-poster.jpg": "d4c24684af24d336fc26a2070549fd03af36df69",
     "notes/light-falls/assets/portrait-1600.jpg": "f94cacd89f130b2ae148b93b005a61564f6f4fc1",
     "notes/light-falls/assets/portrait-960.jpg": "f15a27d73e8e084670946c60c4614c6990e81c20",
-    "notes/light-falls/assets/portrait-full.jpg": "b54f267b789b1d194ca35412064935abb27b0d76"
+    "notes/light-falls/assets/portrait-full.jpg": "b54f267b789b1d194ca35412064935abb27b0d76",
+    "studio/heart.webp": "82c2fa2220db656f72dda7b7258bb5d606ecde6a",
+    "studio/mind.webp": "c6dbcf4b01e80b846f25de588f943a2abd0f4898"
   },
   "excludedBodyFingerprints": {
     "algorithm": "sha256",
@@ -3019,6 +3025,10 @@
     "scripts/test_public_site.py",
     "scripts/verify_public_origin.py",
     "slowshutter.html",
+    "studio/founder.html",
+    "studio/heart.webp",
+    "studio/index.html",
+    "studio/mind.webp",
     "travel/index.html",
     "travel/kumano-kodo-2026/favicon.svg",
     "travel/kumano-kodo-2026/index.html",
